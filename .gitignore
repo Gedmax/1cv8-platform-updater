@@ -1,0 +1,35 @@
+# Логи и временные файлы
+*.log
+logs/
+tmp/
+out/
+
+# Бэкапы и архивы
+*.bak
+*.backup
+backups/
+*.tar.gz
+*.zip
+*.run
+
+# Конфиденциальные данные
+.env
+*.local
+config/
+secrets/
+
+# Операционная система
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.sublime-*
+*.code-workspace
+
+# Системные файлы сборки/тестов
+node_modules/
+vendor/
+coverage/
